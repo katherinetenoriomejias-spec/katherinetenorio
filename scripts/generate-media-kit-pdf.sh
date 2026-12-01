@@ -35,9 +35,11 @@ echo "==> Optimizando imágenes para el PDF"
 if command -v sips >/dev/null 2>&1; then
   mkdir -p "$ROOT/public/fotos/pdf/instagram" "$ROOT/public/fotos/pdf/tiktok"
   for dir in instagram tiktok; do
-    for f in "$ROOT/public/fotos/$dir"/*.webp; do
+    for f in "$ROOT/public/fotos/$dir"/*.webp "$ROOT/public/fotos/$dir"/*.jpg "$ROOT/public/fotos/$dir"/*.jpeg; do
       [ -e "$f" ] || continue
-      out="$ROOT/public/fotos/pdf/$dir/$(basename "${f%.webp}").jpg"
+      base="$(basename "$f")"
+      base="${base%.*}"
+      out="$ROOT/public/fotos/pdf/$dir/$base.jpg"
       if [ ! -f "$out" ] || [ "$f" -nt "$out" ]; then
         sips -s format jpeg -s formatOptions 78 --resampleWidth 640 "$f" --out "$out" >/dev/null
       fi

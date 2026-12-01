@@ -27,28 +27,29 @@ export const translations: Record<string, string> = {
   // Estadísticas
   'En números': 'By the numbers',
   'Estadísticas reales': 'Real statistics',
-  'Cifras oficiales de Instagram y TikTok al 3 de noviembre: seguidores, publicaciones y desempeño del contenido.':
-    'Official Instagram and TikTok figures as of 3 November: followers, posts and content performance.',
+  'Cifras oficiales de Instagram y TikTok: seguidores, publicaciones y desempeño del contenido.':
+    'Official Instagram and TikTok figures: followers, posts and content performance.',
+  'Al 30 de noviembre': 'As of 30 November',
   'Al 3 de noviembre': 'As of 3 November',
   Seguidores: 'Followers',
   Publicaciones: 'Posts',
   Perfil: 'Profile',
-  '98,8 mil seguidores · 585 publicaciones · 866 seguidos.':
-    '98.8K followers · 585 posts · 866 following.',
-  '98.870 seguidores y una variación de −0,3% en los últimos 30 días.':
-    '98,870 followers, a −0.3% change over the last 30 days.',
+  '98,6 mil seguidores · 587 publicaciones · 887 seguidos.':
+    '98.6K followers · 587 posts · 887 following.',
+  '98.600 seguidores y una variación de −0,3% en los últimos 30 días.':
+    '98,600 followers, a −0.3% change over the last 30 days.',
   Reproducciones: 'Views',
-  '2.773.705 reproducciones y 701.214 espectadores en los últimos 90 días.':
-    '2,773,705 views and 701,214 viewers in the last 90 days.',
-  Interacciones: 'Interactions',
-  '37 mil en Reels, 15 mil en Historias y 8,7 mil en publicaciones.':
-    '37K on Reels, 15K on Stories and 8.7K on posts.',
+  '1.791.056 reproducciones y 538.977 espectadores en los últimos 30 días (+65,5%).':
+    '1,791,056 views and 538,977 viewers in the last 30 days (+65.5%).',
+  Visualizaciones: 'Plays',
+  '1,3 M en Historias, 300 mil en Reels y 161 mil en publicaciones. El 52,5% vino de no seguidores.':
+    '1.3M on Stories, 300K on Reels and 161K on posts. 52.5% came from non-followers.',
   'Audiencia por país': 'Audience by country',
   'México 39,3% · Venezuela 9,5% · EE. UU. 7,9% · Chile 6,6% · Colombia 6,3%.':
     'Mexico 39.3% · Venezuela 9.5% · USA 7.9% · Chile 6.6% · Colombia 6.3%.',
   'Género y edad': 'Gender and age',
-  '64,7% mujeres; el 52,9% del público tiene entre 25 y 34 años.':
-    '64.7% women; 52.9% of the audience is aged 25–34.',
+  '64,8% mujeres; el 52,8% del público tiene entre 25 y 34 años.':
+    '64.8% women; 52.8% of the audience is aged 25–34.',
   'Me gusta': 'Likes',
   '69,2 mil seguidores · 1,5 mill. de me gusta · 156 siguiendo.':
     '69.2K followers · 1.5M likes · 156 following.',
@@ -65,8 +66,8 @@ export const translations: Record<string, string> = {
     '25–34 years 28.4% · 35–44 28.2% · 45–54 21.8%.',
   Sexo: 'Gender',
   '68% hombres · 31% mujeres · 1% otro.': '68% men · 31% women · 1% other.',
-  'Cifras oficiales de Instagram y TikTok al 3 de noviembre de 2026.':
-    'Official Instagram and TikTok figures as of 3 November 2026.',
+  'Cifras oficiales de Instagram al 30 de noviembre de 2026 y de TikTok al 3 de noviembre de 2026.':
+    'Official Instagram figures as of 30 November 2026 and TikTok as of 3 November 2026.',
 
   // Propósito
   'MÁS QUE CONTENIDO': 'MORE THAN CONTENT',

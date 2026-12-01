@@ -1,13 +1,14 @@
 {
   "instagram": {
-    "followers": 98870,
-    "posts": 585,
-    "reach": null,
+    "followers": 98600,
+    "posts": 587,
+    "reach": 538977,
     "impressions": null,
-    "views": null,
+    "views": 1791056,
     "engagement": null,
     "growth": null,
-    "audience": "México · Venezuela · Estados Unidos · Chile · Colombia"
+    "audience": "México · Venezuela · Estados Unidos · Chile · Colombia",
+    "updatedAt": "2026-11-30T00:00:00.000Z"
   },
   "tiktok": {
     "followers": 69200,
@@ -18,7 +19,8 @@
     "engagement": null,
     "growth": null,
     "likes": 1500000,
-    "audience": "Chile · México · Venezuela · Colombia · Ecuador"
+    "audience": "Chile · México · Venezuela · Colombia · Ecuador",
+    "updatedAt": "2026-11-03T00:00:00.000Z"
   },
-  "updatedAt": "2026-11-03T00:00:00.000Z"
+  "updatedAt": "2026-11-30T00:00:00.000Z"
 }

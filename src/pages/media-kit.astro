@@ -13,13 +13,18 @@ const short = (value: number | null | undefined) => {
   if (value >= 1000) return `${Math.round(value / 1000)} K`;
   return String(value);
 };
-const updated = new Date(social.updatedAt).toLocaleDateString('es-CL', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-});
+const dateLabel = (iso: string) =>
+  new Date(iso).toLocaleDateString('es-CL', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
+const updated = dateLabel(social.updatedAt);
+const instagramUpdated = dateLabel(social.instagram?.updatedAt ?? social.updatedAt);
+const tiktokUpdated = dateLabel(social.tiktok?.updatedAt ?? social.updatedAt);
 /** Versión JPEG ligera de una imagen, para que el PDF no pese de más. */
-const pdfImg = (src: string) => src.replace('/fotos/', '/fotos/pdf/').replace(/\.webp$/, '.jpg');
+const pdfImg = (src: string) =>
+  src.replace('/fotos/', '/fotos/pdf/').replace(/\.(webp|jpe?g)$/i, '.jpg');
 
 const stats = [
   { label: 'Seguidores en Instagram', value: short(social.instagram.followers) },
@@ -242,7 +247,7 @@ const stats = [
       </div>
 
       <h2 style="margin-top: 6mm;">Instagram</h2>
-      <p class="shots-lead">Cifras oficiales de la cuenta al {updated}.</p>
+      <p class="shots-lead">Cifras oficiales de la cuenta al {instagramUpdated}.</p>
       <div class="shots">
         {instagramShots.map((shot) => (
           <figure class="shot">
@@ -258,7 +263,7 @@ const stats = [
       </div>
 
       <div class="foot">
-        <span>Datos al {updated}.</span>
+        <span>Datos al {instagramUpdated}.</span>
         <span>{profile.social.instagram}</span>
       </div>
     </section>
@@ -270,7 +275,7 @@ const stats = [
       </div>
 
       <h2 style="margin-top: 6mm;">TikTok</h2>
-      <p class="shots-lead">Cifras oficiales de la cuenta al {updated}.</p>
+      <p class="shots-lead">Cifras oficiales de la cuenta al {tiktokUpdated}.</p>
       <div class="shots">
         {tiktokShots.map((shot) => (
           <figure class="shot">
@@ -286,7 +291,7 @@ const stats = [
       </div>
 
       <div class="foot">
-        <span>Datos al {updated}.</span>
+        <span>Datos al {tiktokUpdated}.</span>
         <span>{profile.social.tiktok}</span>
       </div>
     </section>
