@@ -235,7 +235,9 @@ const stats = [
       </div>
 
       <h2>Propósito</h2>
-      <p style="margin: 0; font-size: 10.5px; color: #3c3840;">{purpose.text}</p>
+      <p style="margin: 0 0 2mm; font-family: var(--display); font-size: 16px; font-weight: 600; color: var(--plum); letter-spacing: -0.01em;">{purpose.title}</p>
+      <blockquote style="margin: 0 0 2.5mm; padding-left: 3mm; border-left: 2px solid var(--pink); font-size: 10.5px; color: #3c3840; font-style: italic;">“{purpose.text}”</blockquote>
+      <p style="margin: 0; font-size: 9.5px; color: var(--muted);">{purpose.body}</p>
 
       <div class="foot">
         <span>{profile.name} · Media kit</span>
