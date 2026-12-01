@@ -51,23 +51,22 @@ export const translations: Record<string, string> = {
   '64,8% mujeres; el 52,8% del público tiene entre 25 y 34 años.':
     '64.8% women; 52.8% of the audience is aged 25–34.',
   'Me gusta': 'Likes',
-  '69,2 mil seguidores · 1,5 mill. de me gusta · 156 siguiendo.':
-    '69.2K followers · 1.5M likes · 156 following.',
-  Espectadores: 'Viewers',
-  '22,1 mil espectadores y 16,7 mil nuevos en los últimos 28 días.':
-    '22.1K viewers and 16.7K new ones in the last 28 days.',
-  Rendimiento: 'Performance',
-  '33 mil visualizaciones, 1,3 mil me gusta y 131 comentarios en 28 días.':
-    '33K views, 1.3K likes and 131 comments in 28 days.',
-  'Chile 26,6% · México 21,5% · Venezuela 15,7% · Colombia 6,3% · Ecuador 4,4%.':
-    'Chile 26.6% · Mexico 21.5% · Venezuela 15.7% · Colombia 6.3% · Ecuador 4.4%.',
+  '69,1 mil seguidores · 1,5 mill. de me gusta · 156 siguiendo.':
+    '69.1K followers · 1.5M likes · 156 following.',
+  '69.118 seguidores y −81 netos entre el 3 y el 30 de noviembre.':
+    '69,118 followers and −81 net between 3 and 30 November.',
+  'Mejor horario': 'Best time',
+  'Mayor actividad: 30 de noviembre a las 5 p. m., con 16,7 mil seguidores activos.':
+    'Peak activity: 30 November at 5 pm, with 16.7K active followers.',
+  'México 33,9% · Venezuela 7,2% · Colombia 5,4% · Argentina 5,1% · Chile 4,1%.':
+    'Mexico 33.9% · Venezuela 7.2% · Colombia 5.4% · Argentina 5.1% · Chile 4.1%.',
   Edad: 'Age',
-  '25 a 34 años 28,4% · 35 a 44 28,2% · 45 a 54 21,8%.':
-    '25–34 years 28.4% · 35–44 28.2% · 45–54 21.8%.',
+  '25 a 34 años 43,3% · 35 a 44 23,6% · 18 a 24 16,7% · 45 a 54 10,7% · 55+ 5,7%.':
+    '25–34 years 43.3% · 35–44 23.6% · 18–24 16.7% · 45–54 10.7% · 55+ 5.7%.',
   Sexo: 'Gender',
-  '68% hombres · 31% mujeres · 1% otro.': '68% men · 31% women · 1% other.',
-  'Cifras oficiales de Instagram al 30 de noviembre de 2026 y de TikTok al 3 de noviembre de 2026.':
-    'Official Instagram figures as of 30 November 2026 and TikTok as of 3 November 2026.',
+  '53% mujeres · 47% hombres · 0% otro.': '53% women · 47% men · 0% other.',
+  'Cifras oficiales de Instagram y TikTok al 30 de noviembre de 2026.':
+    'Official Instagram and TikTok figures as of 30 November 2026.',
 
   // Propósito
   'MÁS QUE CONTENIDO': 'MORE THAN CONTENT',

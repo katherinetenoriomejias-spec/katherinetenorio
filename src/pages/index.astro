@@ -224,7 +224,9 @@ const tiktokFullDate = dateLabel(socialData.tiktok?.updatedAt ?? socialData.upda
       </div>
 
       <p class="stats-foot">
-        Cifras oficiales de Instagram al {instagramFullDate} y de TikTok al {tiktokFullDate}.
+        {instagramFullDate === tiktokFullDate
+          ? `Cifras oficiales de Instagram y TikTok al ${instagramFullDate}.`
+          : `Cifras oficiales de Instagram al ${instagramFullDate} y de TikTok al ${tiktokFullDate}.`}
       </p>
     </div>
   </section>
