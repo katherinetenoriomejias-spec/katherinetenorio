@@ -55,6 +55,12 @@ export const translations: Record<string, string> = {
     '69.1K followers · 1.5M likes · 156 following.',
   '69.118 seguidores y −81 netos entre el 3 y el 30 de noviembre.':
     '69,118 followers and −81 net between 3 and 30 November.',
+  Rendimiento: 'Performance',
+  '21,6 mil visualizaciones, 598 me gusta, 42 comentarios y 50 veces compartido en 28 días.':
+    '21.6K views, 598 likes, 42 comments and 50 shares in 28 days.',
+  'Fuente de tráfico': 'Traffic source',
+  'Para ti 69,7% · Perfil personal 19,2% · Sonido 9,8% · Siguiendo 0,7% · Búsqueda 0,6%.':
+    'For You 69.7% · Personal profile 19.2% · Sound 9.8% · Following 0.7% · Search 0.6%.',
   'Mejor horario': 'Best time',
   'Mayor actividad: 30 de noviembre a las 5 p. m., con 16,7 mil seguidores activos.':
     'Peak activity: 30 November at 5 pm, with 16.7K active followers.',

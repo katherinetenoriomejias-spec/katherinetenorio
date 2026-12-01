@@ -135,6 +135,9 @@ const stats = [
       .pack-text { margin: 0; font-size: 9.5px; color: #3c3840; white-space: pre-line; }
       .shots-lead { margin: 0 0 3mm; font-size: 9px; color: var(--muted); }
       .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 4mm; }
+      .shots.shots-four { grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+      .shots-four .shot-frame { height: 84mm; }
+      .shots-four .shot figcaption { font-size: 7px; }
       .shot { margin: 0; break-inside: avoid; }
       .shot-frame {
         height: 90mm;
@@ -276,7 +279,7 @@ const stats = [
 
       <h2 style="margin-top: 6mm;">TikTok</h2>
       <p class="shots-lead">Cifras oficiales de la cuenta al {tiktokUpdated}.</p>
-      <div class="shots">
+      <div class="shots shots-four">
         {tiktokShots.map((shot) => (
           <figure class="shot">
             <div class="shot-frame">

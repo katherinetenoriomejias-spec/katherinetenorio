@@ -480,10 +480,16 @@ export const tiktokShots: StatShot[] = [
     alt: 'Perfil de TikTok de Katha Tenorio con 69,1 mil seguidores y 1,5 millones de me gusta',
   },
   {
-    src: asset('/fotos/tiktok/seguidores.jpg'),
-    title: 'Seguidores',
-    caption: '69.118 seguidores y −81 netos entre el 3 y el 30 de noviembre.',
-    alt: 'Estadísticas de seguidores de TikTok: 69.118 seguidores y −81 netos en 28 días',
+    src: asset('/fotos/tiktok/rendimiento.jpg'),
+    title: 'Rendimiento',
+    caption: '21,6 mil visualizaciones, 598 me gusta, 42 comentarios y 50 veces compartido en 28 días.',
+    alt: 'Métricas clave de TikTok: 21,6 mil visualizaciones, 598 me gusta y 42 comentarios en 28 días',
+  },
+  {
+    src: asset('/fotos/tiktok/fuente-trafico.jpg'),
+    title: 'Fuente de tráfico',
+    caption: 'Para ti 69,7% · Perfil personal 19,2% · Sonido 9,8% · Siguiendo 0,7% · Búsqueda 0,6%.',
+    alt: 'Fuente de tráfico de TikTok: Para ti 69,7% y perfil personal 19,2%',
   },
   {
     src: asset('/fotos/tiktok/horario.jpg'),
