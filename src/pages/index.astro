@@ -114,10 +114,28 @@ const tiktokFullDate = dateLabel(socialData.tiktok?.updatedAt ?? socialData.upda
         <span class="eyebrow">En números</span>
         <h2>Estadísticas reales</h2>
         <p class="lead stats-lead">
-          Cifras oficiales de TikTok: seguidores y desempeño del contenido.
+          Cifras oficiales de Instagram y TikTok: seguidores y desempeño del contenido.
         </p>
       </div>
 
+
+      <div class="social-box" data-stats>
+        <div class="stats-head">
+          <h3>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" />
+            </svg>
+            Instagram
+          </h3>
+          <span class="stats-date">Al {instagramDate}</span>
+        </div>
+        <div class="stat-grid stat-grid-pair">
+          <div class="stat"><b data-stat="instagram.followers">{num(stats.instagram.followers)}</b><span>Seguidores</span></div>
+          <div class="stat"><b data-stat="instagram.posts">{num(stats.instagram.posts)}</b><span>Publicaciones</span></div>
+        </div>
+      </div>
 
       <div class="social-box" data-stats>
         <div class="stats-head">
@@ -173,7 +191,9 @@ const tiktokFullDate = dateLabel(socialData.tiktok?.updatedAt ?? socialData.upda
       </div>
 
       <p class="stats-foot">
-        {`Cifras oficiales de TikTok al ${tiktokFullDate}.`}
+        {instagramFullDate === tiktokFullDate
+          ? `Cifras oficiales de Instagram y TikTok al ${instagramFullDate}.`
+          : `Cifras oficiales de Instagram al ${instagramFullDate} y de TikTok al ${tiktokFullDate}.`}
       </p>
     </div>
   </section>

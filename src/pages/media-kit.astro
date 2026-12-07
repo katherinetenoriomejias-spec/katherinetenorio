@@ -20,14 +20,17 @@ const dateLabel = (iso: string) =>
     year: 'numeric',
   });
 const updated = dateLabel(social.updatedAt);
+const instagramUpdated = dateLabel(social.instagram?.updatedAt ?? social.updatedAt);
 const tiktokUpdated = dateLabel(social.tiktok?.updatedAt ?? social.updatedAt);
 /** Versión JPEG ligera de una imagen, para que el PDF no pese de más. */
 const pdfImg = (src: string) =>
   src.replace('/fotos/', '/fotos/pdf/').replace(/\.(webp|jpe?g)$/i, '.jpg');
 
 const stats = [
+  { label: 'Seguidores en Instagram', value: short(social.instagram.followers) },
   { label: 'Seguidores en TikTok', value: short(social.tiktok.followers) },
   { label: 'Me gusta en TikTok', value: short(social.tiktok.likes) },
+  { label: 'Publicaciones en Instagram', value: fmt(social.instagram.posts) },
 ];
 ---
 
@@ -242,6 +245,27 @@ const stats = [
       </div>
     </section>
 
+
+    <section class="page">
+      <div class="top">
+        <img src={asset('/fotos/logo-katha.svg')} alt="Katha Tenorio" />
+        <small>Estadísticas reales · Instagram</small>
+      </div>
+
+      <h2 style="margin-top: 6mm;">Instagram</h2>
+      <p class="shots-lead">Cifras oficiales de la cuenta al {instagramUpdated}.</p>
+      <div class="stats">
+        <div class="stat"><b>{short(social.instagram.followers)}</b><span>Seguidores</span></div>
+        <div class="stat"><b>{fmt(social.instagram.posts)}</b><span>Publicaciones</span></div>
+        <div class="stat"><b>{short(social.instagram.views)}</b><span>Reproducciones (30 días)</span></div>
+        <div class="stat"><b>{short(social.instagram.reach)}</b><span>Espectadores (30 días)</span></div>
+      </div>
+
+      <div class="foot">
+        <span>Datos al {instagramUpdated}.</span>
+        <span>{profile.social.instagram}</span>
+      </div>
+    </section>
 
     <section class="page">
       <div class="top">
