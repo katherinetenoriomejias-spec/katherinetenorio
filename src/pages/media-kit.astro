@@ -1,6 +1,6 @@
 ---
 import { readFileSync } from 'node:fs';
-import { profile, asset, services, talks, purpose, tiktokShots } from '../content/kit';
+import { profile, asset, services, talks, purpose, instagramShots, tiktokShots } from '../content/kit';
 
 const social = JSON.parse(
   readFileSync(new URL('../../public/data/social.json', import.meta.url), 'utf8'),
@@ -254,11 +254,18 @@ const stats = [
 
       <h2 style="margin-top: 6mm;">Instagram</h2>
       <p class="shots-lead">Cifras oficiales de la cuenta al {instagramUpdated}.</p>
-      <div class="stats">
-        <div class="stat"><b>{short(social.instagram.followers)}</b><span>Seguidores</span></div>
-        <div class="stat"><b>{fmt(social.instagram.posts)}</b><span>Publicaciones</span></div>
-        <div class="stat"><b>{short(social.instagram.views)}</b><span>Reproducciones (30 días)</span></div>
-        <div class="stat"><b>{short(social.instagram.reach)}</b><span>Espectadores (30 días)</span></div>
+      <div class="shots shots-four">
+        {instagramShots.map((shot) => (
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src={pdfImg(shot.src)} alt={shot.alt} decoding="async" />
+            </div>
+            <figcaption>
+              <b>{shot.title}</b>
+              <span>{shot.caption}</span>
+            </figcaption>
+          </figure>
+        ))}
       </div>
 
       <div class="foot">

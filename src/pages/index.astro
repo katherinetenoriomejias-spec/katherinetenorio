@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import Layout from '../layouts/Layout.astro';
 import CollabCard from '../components/CollabCard.astro';
-import { profile, services, talks, collaborations, packages, purpose, tiktokShots, asset, thumbOf } from '../content/kit';
+import { profile, services, talks, collaborations, packages, purpose, instagramShots, tiktokShots, asset, thumbOf } from '../content/kit';
 
 const num = (value: number | null) =>
   value === null ? '—' : new Intl.NumberFormat('es-ES').format(value);
@@ -134,6 +134,40 @@ const tiktokFullDate = dateLabel(socialData.tiktok?.updatedAt ?? socialData.upda
         <div class="stat-grid stat-grid-pair">
           <div class="stat"><b data-stat="instagram.followers">{num(stats.instagram.followers)}</b><span>Seguidores</span></div>
           <div class="stat"><b data-stat="instagram.posts">{num(stats.instagram.posts)}</b><span>Publicaciones</span></div>
+        </div>
+
+        <div
+          class="stats-carousel"
+          data-carousel
+          role="region"
+          aria-roledescription="carrusel"
+          aria-label="Capturas de las estadísticas de Instagram"
+        >
+          <div class="carousel-viewport" data-carousel-viewport>
+            <div class="carousel-track">
+              {instagramShots.map((shot, index) => (
+                <figure class="carousel-slide" data-carousel-slide>
+                  <img
+                    src={shot.src}
+                    alt={shot.alt}
+                    loading={index === 0 ? 'eager' : 'lazy'}
+                    decoding="async"
+                    width="760"
+                    height="1450"
+                  />
+                  <figcaption>
+                    <strong>{shot.title}</strong>
+                    <span>{shot.caption}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" data-carousel-prev aria-label="Captura anterior">←</button>
+            <div class="carousel-dots" data-carousel-dots></div>
+            <button type="button" class="carousel-btn" data-carousel-next aria-label="Captura siguiente">→</button>
+          </div>
         </div>
       </div>
 
