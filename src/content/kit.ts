@@ -446,16 +446,28 @@ export const instagramShots: StatShot[] = [
     alt: 'Resumen de Instagram: 2.328.471 visualizaciones y 99.050 seguidores en 30 días',
   },
   {
+    src: asset('/fotos/instagram/reproducciones.jpg'),
+    title: 'Reproducciones',
+    caption: '2.328.471 reproducciones y 655.415 espectadores en 30 días (+185,2%).',
+    alt: 'Reproducciones y espectadores de Instagram en los últimos 30 días',
+  },
+  {
     src: asset('/fotos/instagram/visualizaciones.jpg'),
     title: 'Visualizaciones',
     caption: '847.514 de seguidores y 1.246.732 de no seguidores (+411,4% no seguidores).',
-    alt: 'Visualizaciones de seguidores y no seguidores en Instagram en los últimos 30 días',
+    alt: 'Visualizaciones de seguidores y no seguidores en Instagram',
+  },
+  {
+    src: asset('/fotos/instagram/interacciones.jpg'),
+    title: 'Contenido e interacciones',
+    caption: '1,3 M en Historias, 684 mil en Reels y 362 mil en publicaciones.',
+    alt: 'Visualizaciones e interacciones por tipo de contenido en Instagram',
   },
   {
     src: asset('/fotos/instagram/seguidores.jpg'),
     title: 'Seguidores',
-    caption: '99.050 seguidores, +233 netos y +1.115 nuevos. 64,8% mujeres y 35,2% hombres.',
-    alt: 'Crecimiento y género de seguidores de Instagram: 99.050 seguidores',
+    caption: '99.050 seguidores, +233 netos y +1.115 nuevos en los últimos 30 días.',
+    alt: 'Crecimiento y género de seguidores de Instagram',
   },
   {
     src: asset('/fotos/instagram/audiencia-lugares.jpg'),

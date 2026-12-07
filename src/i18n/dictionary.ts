@@ -49,8 +49,8 @@ export const translations: Record<string, string> = {
   'Contenido e interacciones': 'Content and interactions',
   '1,3 M en Historias, 684 mil en Reels y 362 mil en publicaciones.':
     '1.3M on Stories, 684K on Reels and 362K on posts.',
-  '99.050 seguidores, +233 netos y +1.115 nuevos. 64,8% mujeres y 35,2% hombres.':
-    '99,050 followers, +233 net and +1,115 new. 64.8% women and 35.2% men.',
+  '99.050 seguidores, +233 netos y +1.115 nuevos en los últimos 30 días.':
+    '99,050 followers, +233 net and +1,115 new in the last 30 days.',
   'Audiencia por país y edad': 'Audience by country and age',
   'México 39,3% · Venezuela 9,6% · EE. UU. 7,9% · Chile 6,6% · Colombia 6,3%. 52,7% tiene 25–34 años.':
     'Mexico 39.3% · Venezuela 9.6% · USA 7.9% · Chile 6.6% · Colombia 6.3%. 52.7% are aged 25–34.',
