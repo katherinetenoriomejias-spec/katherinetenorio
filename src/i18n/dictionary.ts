@@ -29,27 +29,34 @@ export const translations: Record<string, string> = {
   'Estadísticas reales': 'Real statistics',
   'Cifras oficiales de Instagram y TikTok: seguidores, publicaciones y desempeño del contenido.':
     'Official Instagram and TikTok figures: followers, posts and content performance.',
+  'Al 6 de diciembre': 'As of 6 December',
   'Al 30 de noviembre': 'As of 30 November',
   'Al 3 de noviembre': 'As of 3 November',
   Seguidores: 'Followers',
   Publicaciones: 'Posts',
   Perfil: 'Profile',
-  '98,6 mil seguidores · 587 publicaciones · 887 seguidos.':
-    '98.6K followers · 587 posts · 887 following.',
-  '98.600 seguidores y una variación de −0,3% en los últimos 30 días.':
-    '98,600 followers, a −0.3% change over the last 30 days.',
+  '99 mil seguidores · 591 publicaciones · 891 seguidos.':
+    '99K followers · 591 posts · 891 following.',
+  Resumen: 'Overview',
+  '2.328.471 visualizaciones y 99.050 seguidores en los últimos 30 días (+185,2%).':
+    '2,328,471 views and 99,050 followers in the last 30 days (+185.2%).',
   Reproducciones: 'Views',
-  '1.791.056 reproducciones y 538.977 espectadores en los últimos 30 días (+65,5%).':
-    '1,791,056 views and 538,977 viewers in the last 30 days (+65.5%).',
+  '2.328.471 reproducciones y 655.415 espectadores en 30 días (+185,2%).':
+    '2,328,471 views and 655,415 viewers in 30 days (+185.2%).',
   Visualizaciones: 'Plays',
-  '1,3 M en Historias, 300 mil en Reels y 161 mil en publicaciones. El 52,5% vino de no seguidores.':
-    '1.3M on Stories, 300K on Reels and 161K on posts. 52.5% came from non-followers.',
-  'Audiencia por país': 'Audience by country',
-  'México 39,3% · Venezuela 9,5% · EE. UU. 7,9% · Chile 6,6% · Colombia 6,3%.':
-    'Mexico 39.3% · Venezuela 9.5% · USA 7.9% · Chile 6.6% · Colombia 6.3%.',
-  'Género y edad': 'Gender and age',
-  '64,8% mujeres; el 52,8% del público tiene entre 25 y 34 años.':
-    '64.8% women; 52.8% of the audience is aged 25–34.',
+  '847.514 de seguidores y 1.246.732 de no seguidores (+411,4% no seguidores).':
+    '847,514 from followers and 1,246,732 from non-followers (+411.4% non-followers).',
+  'Contenido e interacciones': 'Content and interactions',
+  '1,3 M en Historias, 684 mil en Reels y 362 mil en publicaciones.':
+    '1.3M on Stories, 684K on Reels and 362K on posts.',
+  '99.050 seguidores, +233 netos y +1.115 nuevos en los últimos 30 días.':
+    '99,050 followers, +233 net and +1,115 new in the last 30 days.',
+  'Audiencia por país y edad': 'Audience by country and age',
+  'México 39,3% · Venezuela 9,6% · EE. UU. 7,9% · Chile 6,6% · Colombia 6,3%. 52,7% tiene 25–34 años.':
+    'Mexico 39.3% · Venezuela 9.6% · USA 7.9% · Chile 6.6% · Colombia 6.3%. 52.7% are aged 25–34.',
+  'Idiomas y horarios': 'Languages and timing',
+  'Español 97,5% · Inglés 1,6%. Momentos de mayor actividad de la audiencia.':
+    'Spanish 97.5% · English 1.6%. Peak audience activity times.',
   'Me gusta': 'Likes',
   '69,1 mil seguidores · 1,5 mill. de me gusta · 156 siguiendo.':
     '69.1K followers · 1.5M likes · 156 following.',
