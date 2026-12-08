@@ -521,12 +521,6 @@ export const tiktokShots: StatShot[] = [
     caption: '15,2 mil espectadores · 12,3 mil nuevos (+162,5%) · 75% mujeres y 25% hombres.',
     alt: 'Espectadores de TikTok: 15,2 mil espectadores, 12,3 mil nuevos y 75% mujeres',
   },
-  {
-    src: asset('/fotos/tiktok/horario-espectadores-2026.jpg'),
-    title: 'Horario de espectadores',
-    caption: 'Mayor actividad: domingo 6 de diciembre, entre 12 p. m. y 1 p. m.',
-    alt: 'Horario de mayor actividad de los espectadores de TikTok: domingo 6 de diciembre al mediodía',
-  },
 ];
 
 export const purpose = {
