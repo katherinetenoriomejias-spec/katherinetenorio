@@ -434,28 +434,34 @@ export interface StatShot {
 /** Capturas de las estadísticas de Instagram, en orden narrativo. */
 export const instagramShots: StatShot[] = [
   {
-    src: asset('/fotos/instagram/perfil.jpg'),
+    src: asset('/fotos/instagram/perfil-2026.jpg'),
     title: 'Perfil',
     caption: '99 mil seguidores · 591 publicaciones · 891 seguidos.',
     alt: 'Perfil de Instagram de Katha Tenorio con 99 mil seguidores y 591 publicaciones',
   },
   {
-    src: asset('/fotos/instagram/resumen.jpg'),
+    src: asset('/fotos/instagram/resumen-2026.jpg'),
     title: 'Resumen',
     caption: '2.328.471 visualizaciones y 99.050 seguidores en los últimos 30 días (+185,2%).',
     alt: 'Resumen de Instagram: 2.328.471 visualizaciones y 99.050 seguidores en 30 días',
   },
   {
-    src: asset('/fotos/instagram/seguidores.jpg'),
+    src: asset('/fotos/instagram/seguidores-2026.jpg'),
     title: 'Seguidores',
-    caption: '99.050 seguidores, +233 netos y +1.115 nuevos en los últimos 30 días.',
-    alt: 'Crecimiento y género de seguidores de Instagram',
+    caption: '99.050 seguidores, +233 netos y +1.115 nuevos. 64,8% mujeres y 35,2% hombres.',
+    alt: 'Seguidores de Instagram: 99.050 seguidores, +233 netos, 64,8% mujeres',
   },
   {
-    src: asset('/fotos/instagram/reproducciones.jpg'),
+    src: asset('/fotos/instagram/reproducciones-2026.jpg'),
     title: 'Reproducciones',
     caption: '2.328.471 reproducciones y 655.415 espectadores en 30 días (+185,2%).',
     alt: 'Reproducciones y espectadores de Instagram en los últimos 30 días',
+  },
+  {
+    src: asset('/fotos/instagram/visualizaciones-2026.jpg'),
+    title: 'Visualizaciones',
+    caption: '847.514 visualizaciones de seguidores y 1.246.732 de no seguidores (+411,4%).',
+    alt: 'Visualizaciones de seguidores y no seguidores en Instagram',
   },
 ];
 
