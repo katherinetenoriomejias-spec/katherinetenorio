@@ -463,6 +463,24 @@ export const instagramShots: StatShot[] = [
     caption: '847.514 visualizaciones de seguidores y 1.246.732 de no seguidores (+411,4%).',
     alt: 'Visualizaciones de seguidores y no seguidores en Instagram',
   },
+  {
+    src: asset('/fotos/instagram/interacciones-2026.jpg'),
+    title: 'Contenido e interacciones',
+    caption: '1,3 M en Historias, 684 mil en Reels y 362 mil en publicaciones; 15 mil interacciones en Reels.',
+    alt: 'Visualizaciones e interacciones por tipo de contenido en Instagram',
+  },
+  {
+    src: asset('/fotos/instagram/audiencia-lugares-2026.jpg'),
+    title: 'Audiencia por país y edad',
+    caption: 'México 39,3% · Venezuela 9,6% · EE. UU. 7,9% · Chile 6,6% · Colombia 6,3%. 52,7% tiene 25–34 años.',
+    alt: 'Países y rango de edad de la audiencia de Instagram',
+  },
+  {
+    src: asset('/fotos/instagram/idiomas-horarios-2026.jpg'),
+    title: 'Idiomas y horarios',
+    caption: 'Español 97,5% · Inglés 1,6%. Momentos de mayor actividad de la audiencia.',
+    alt: 'Idiomas principales y momentos de actividad de los seguidores en Instagram',
+  },
 ];
 
 /** Capturas de las estadísticas de TikTok, en orden narrativo. */
